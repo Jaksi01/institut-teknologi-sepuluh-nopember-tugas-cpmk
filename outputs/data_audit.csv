@@ -1,0 +1,13 @@
+photo,proof_file,proof_exists,width,height,exif_tag_count,datetime_original,camera_make,camera_model,gps_metadata_present
+foto01.jpg,foto01_bukti.jpg,True,2944,2944,19,2026:12:15 14:52:49,ITEL,itel S666LN,False
+foto10.jpg,foto10_bukti.jpg,True,2944,2944,19,2026:12:15 15:15:14,ITEL,itel S666LN,False
+foto11.jpg,foto11_bukti.jpg,True,2944,2944,19,2026:12:15 15:17:22,ITEL,itel S666LN,False
+foto12.jpg,foto12_bukti.jpg,True,2944,2944,19,2026:12:15 15:19:50,ITEL,itel S666LN,False
+foto2.jpg,foto2_bukti.jpg,True,2944,2944,19,2026:12:15 14:56:14,ITEL,itel S666LN,False
+foto3.jpg,foto3_bukti.jpg,True,2944,2944,19,2026:12:15 14:54:15,ITEL,itel S666LN,False
+foto4.jpg,foto4_bukti.jpg,True,2944,2944,19,2026:12:15 15:07:10,ITEL,itel S666LN,False
+foto5.jpg,foto5_bukti.jpg,True,2944,2944,19,2026:12:15 15:00:08,ITEL,itel S666LN,False
+foto6.jpg,foto6_bukti.jpg,True,2944,2944,19,2026:12:15 15:11:26,ITEL,itel S666LN,False
+foto7.jpg,foto7_bukti.jpg,True,2944,2944,19,2026:12:15 15:12:37,ITEL,itel S666LN,False
+foto8.jpg,foto8_bukti.jpg,True,2944,2944,19,2026:12:15 15:12:20,ITEL,itel S666LN,False
+foto9.jpg,foto9_bukti.jpg,True,2944,2944,19,2026:12:15 15:14:07,ITEL,itel S666LN,False

@@ -1,0 +1,6 @@
+numpy
+opencv-python
+Pillow
+scikit-image
+simple-lama-inpainting
+lpips

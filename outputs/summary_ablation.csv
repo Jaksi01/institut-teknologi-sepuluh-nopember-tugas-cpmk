@@ -1,0 +1,9 @@
+method,radius_px,n_cases,mean_psnr_mask_db,mean_ssim_mask
+navier_stokes,1,9,14.912611,0.354675
+navier_stokes,3,9,15.336244,0.389912
+navier_stokes,5,9,15.358678,0.391322
+navier_stokes,7,9,15.393111,0.391216
+telea,1,9,12.895011,0.227875
+telea,3,9,12.811156,0.38705
+telea,5,9,14.159333,0.390757
+telea,7,9,14.666967,0.391531
